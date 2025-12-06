@@ -1,0 +1,206 @@
+================================================================================
+                    PUSH TO GITHUB - VISUAL GUIDE
+================================================================================
+
+STEP 1: RUN THE SCRIPT
+────────────────────────────────────────────────────────────────────────────
+
+Windows:
+  ┌─────────────────────────────────────────────────────────┐
+  │ C:\Users\parim\Desktop\deeplogic>push_to_github.bat    │
+  │                                                         │
+  │ ============================================================
+  │ Pushing Invoice QC Service to GitHub
+  │ ============================================================
+  │                                                         │
+  │ Initializing git repository...                         │
+  │ Configuring git...                                     │
+  │ Adding all files to git...                             │
+  │ Committing changes...                                  │
+  │ Adding remote repository...                            │
+  │ Pushing to GitHub...                                   │
+  │ (You may be prompted to enter your GitHub credentials) │
+  │                                                         │
+  │ ============================================================
+  │ SUCCESS! Code pushed to GitHub!
+  │ ============================================================
+  └─────────────────────────────────────────────────────────┘
+
+Linux/Mac:
+  ┌─────────────────────────────────────────────────────────┐
+  │ $ chmod +x push_to_github.sh                           │
+  │ $ ./push_to_github.sh                                  │
+  │                                                         │
+  │ [Same output as above]                                 │
+  └─────────────────────────────────────────────────────────┘
+
+================================================================================
+
+STEP 2: ENTER GITHUB CREDENTIALS
+────────────────────────────────────────────────────────────────────────────
+
+When prompted:
+
+  Username for 'https://github.com': [Your GitHub Username]
+  Password for 'https://[username]@github.com': [Personal Access Token]
+
+  ⚠️  NOTE: Use Personal Access Token, NOT your GitHub password!
+      Get token from: https://github.com/settings/tokens
+
+================================================================================
+
+STEP 3: WAIT FOR COMPLETION
+────────────────────────────────────────────────────────────────────────────
+
+  ┌─────────────────────────────────────────────────────────┐
+  │ Pushing to GitHub...                                   │
+  │ Enumerating objects: 150, done.                        │
+  │ Counting objects: 100% (150/150), done.                │
+  │ Compressing objects: 100% (120/120), done.             │
+  │ Writing objects: 100% (150/150), done.                 │
+  │ Total 150 (delta 0), reused 0 (delta 0)                │
+  │ remote: Resolving deltas: 100% (50/50), done.          │
+  │ To https://github.com/parimal1009/InvoiceIQ-...        │
+  │  * [new branch]      main -> main                      │
+  │ Branch 'main' set up to track 'origin/main'.           │
+  │                                                         │
+  │ ============================================================
+  │ SUCCESS! Code pushed to GitHub!
+  │ ============================================================
+  └─────────────────────────────────────────────────────────┘
+
+================================================================================
+
+STEP 4: VERIFY ON GITHUB
+────────────────────────────────────────────────────────────────────────────
+
+Open your browser and visit:
+
+  https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+You should see:
+
+  ┌─────────────────────────────────────────────────────────┐
+  │ InvoiceIQ-AI-Powered-Invoice-Extraction-...            │
+  │                                                         │
+  │ [Code] [Issues] [Pull requests] [Discussions]          │
+  │                                                         │
+  │ Main branch                                            │
+  │                                                         │
+  │ 📁 invoice_qc/                                         │
+  │ 📁 frontend/                                           │
+  │ 📄 README.md                                           │
+  │ 📄 requirements.txt                                    │
+  │ 📄 .env                                                │
+  │ 📄 setup.py                                            │
+  │ 📄 Dockerfile                                          │
+  │ 📄 [15+ more files]                                    │
+  │                                                         │
+  │ Latest commit: Initial commit: Invoice QC Service      │
+  │ [Your commit message]                                  │
+  └─────────────────────────────────────────────────────────┘
+
+================================================================================
+
+STEP 5: ADD VIDEO LINK (OPTIONAL)
+────────────────────────────────────────────────────────────────────────────
+
+1. Click on README.md in GitHub
+2. Click the pencil icon (Edit)
+3. Find "Video Demonstration" section
+4. Replace placeholder with your video link
+5. Click "Commit changes"
+
+Before:
+  ## Video Demonstration
+  **Video Link**: [Upload your video to Google Drive and add the link here]
+
+After:
+  ## Video Demonstration
+  **Video Link**: https://drive.google.com/file/d/YOUR_VIDEO_ID/view
+
+================================================================================
+
+STEP 6: ADD COLLABORATORS (OPTIONAL)
+────────────────────────────────────────────────────────────────────────────
+
+1. Go to Settings (gear icon)
+2. Click "Collaborators" in left menu
+3. Click "Add people"
+4. Search for: deeplogicaitech
+5. Click "Add"
+6. Repeat for: csvinay
+
+================================================================================
+
+STEP 7: SHARE REPOSITORY LINK
+────────────────────────────────────────────────────────────────────────────
+
+Copy this link for submission:
+
+  https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+Share with:
+  - deeplogicaitech
+  - csvinay
+  - Your instructor/reviewer
+
+================================================================================
+
+TROUBLESHOOTING
+────────────────────────────────────────────────────────────────────────────
+
+Problem: "Repository not found"
+Solution: 
+  1. Check URL is correct
+  2. Verify repository exists on GitHub
+  3. Check you have access
+
+Problem: "Authentication failed"
+Solution:
+  1. Use Personal Access Token (not password)
+  2. Get token: https://github.com/settings/tokens
+  3. Select scopes: repo, workflow
+  4. Copy and use as password
+
+Problem: "fatal: not a git repository"
+Solution:
+  1. Run: git init
+  2. Run: git remote add origin [URL]
+  3. Run: git push -u origin main
+
+================================================================================
+
+SUCCESS INDICATORS
+────────────────────────────────────────────────────────────────────────────
+
+✓ Script completes without errors
+✓ "SUCCESS! Code pushed to GitHub!" message appears
+✓ Repository URL shows all your files
+✓ Commit message visible in GitHub
+✓ All Python files present
+✓ All documentation files present
+
+================================================================================
+
+WHAT'S NEXT
+────────────────────────────────────────────────────────────────────────────
+
+1. ✓ Code pushed to GitHub
+2. ✓ Repository verified
+3. → Add video link to README
+4. → Add collaborators
+5. → Share link for submission
+6. → Submit for review
+
+================================================================================
+
+YOU'RE DONE! 🎉
+
+Your code is now on GitHub!
+
+Repository: https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+Share this link for submission!
+
+================================================================================

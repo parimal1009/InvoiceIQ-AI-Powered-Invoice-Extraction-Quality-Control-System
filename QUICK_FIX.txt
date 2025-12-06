@@ -1,0 +1,131 @@
+================================================================================
+                    QUICK FIX - GITHUB SECRETS ISSUE
+================================================================================
+
+PROBLEM:
+GitHub detected API keys in .env and blocked the push
+
+SOLUTION:
+Remove the problematic commit and push again without secrets
+
+================================================================================
+
+OPTION 1: AUTOMATED FIX (Easiest)
+────────────────────────────────────────────────────────────────────────────
+
+Windows:
+  FIX_SECRETS_AND_PUSH.bat
+
+This will:
+  1. Remove the commit with secrets
+  2. Stage files without secrets
+  3. Create new clean commit
+  4. Push to GitHub
+
+================================================================================
+
+OPTION 2: MANUAL FIX (Step by Step)
+────────────────────────────────────────────────────────────────────────────
+
+Step 1: Reset Last Commit
+  git reset --soft HEAD~1
+
+Step 2: Unstage Files with Secrets
+  git reset HEAD .env
+  git reset HEAD INSTALL.md
+  git reset HEAD QUICK_COMMANDS.md
+  git reset HEAD README.md
+  git reset HEAD START_HERE.md
+
+Step 3: Stage Everything Else
+  git add .
+
+Step 4: Create New Commit
+  git commit -m "Initial commit: Invoice QC Service - AI-powered invoice extraction and validation system"
+
+Step 5: Force Push
+  git push -u origin main --force
+
+================================================================================
+
+OPTION 3: ONE-LINER FIX
+────────────────────────────────────────────────────────────────────────────
+
+git reset --soft HEAD~1 && git reset HEAD .env INSTALL.md QUICK_COMMANDS.md README.md START_HERE.md && git add . && git commit -m "Initial commit: Invoice QC Service - AI-powered invoice extraction and validation system" && git push -u origin main --force
+
+================================================================================
+
+WHAT WAS CHANGED:
+────────────────────────────────────────────────────────────────────────────
+
+.env file:
+  BEFORE: GROQ_API_KEY="<actual_key_removed>"
+  AFTER:  GROQ_API_KEY="your_groq_api_key_here"
+
+  BEFORE: HF_TOKEN="<actual_token_removed>"
+  AFTER:  HF_TOKEN="your_hugging_face_token_here"
+
+NEW FILE:
+  .env.example - Created with placeholder values
+
+================================================================================
+
+AFTER FIX:
+────────────────────────────────────────────────────────────────────────────
+
+1. Your code will be pushed without secrets ✓
+2. .env.example shows how to configure ✓
+3. .env is in .gitignore (won't be committed) ✓
+4. Add your real keys to .env locally ✓
+
+================================================================================
+
+TO USE API KEYS LOCALLY:
+────────────────────────────────────────────────────────────────────────────
+
+1. Copy .env.example to .env:
+   cp .env.example .env
+
+2. Edit .env and add your actual keys:
+   GROQ_API_KEY="your_actual_key_here"
+   HF_TOKEN="your_actual_token_here"
+
+3. .env won't be committed (it's in .gitignore)
+
+================================================================================
+
+VERIFY FIX:
+────────────────────────────────────────────────────────────────────────────
+
+After push, check:
+  git log                    # Should show clean commit
+  git remote -v              # Should show origin
+  git status                 # Should show "nothing to commit"
+
+Visit repository:
+  https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+No secrets should be visible in the code!
+
+================================================================================
+
+CHOOSE YOUR FIX METHOD:
+────────────────────────────────────────────────────────────────────────────
+
+FASTEST:
+  FIX_SECRETS_AND_PUSH.bat
+
+MANUAL:
+  Run the 5 commands in "OPTION 2" above
+
+ONE-LINER:
+  Copy the command in "OPTION 3" above
+
+================================================================================
+
+YOUR REPOSITORY:
+https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+FIX IT NOW! 🔐
+
+================================================================================

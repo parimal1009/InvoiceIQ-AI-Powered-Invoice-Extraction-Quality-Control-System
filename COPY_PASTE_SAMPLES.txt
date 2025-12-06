@@ -1,0 +1,190 @@
+================================================================================
+SAMPLE JSON INPUTS - COPY & PASTE
+================================================================================
+
+SAMPLE 1: VALID INVOICE (Copy everything below)
+--------------------------------------------------------------------------------
+[
+  {
+    "invoice_number": "INV-2024-001",
+    "invoice_date": "2024-01-15",
+    "due_date": "2024-02-15",
+    "seller_name": "ACME Corporation",
+    "seller_address": "123 Business Street, Berlin, Germany",
+    "seller_tax_id": "DE123456789",
+    "buyer_name": "Example GmbH",
+    "buyer_address": "456 Client Avenue, Munich, Germany",
+    "buyer_tax_id": "DE987654321",
+    "currency": "EUR",
+    "net_total": 1000.00,
+    "tax_amount": 190.00,
+    "gross_total": 1190.00,
+    "payment_terms": "Net 30",
+    "external_reference": "PO-2024-100",
+    "line_items": [
+      {
+        "description": "Professional Services - Consulting",
+        "quantity": 10,
+        "unit_price": 100.00,
+        "line_total": 1000.00
+      }
+    ]
+  }
+]
+--------------------------------------------------------------------------------
+EXPECTED: Valid ✓ - No errors
+
+
+SAMPLE 2: MINIMAL VALID INVOICE (Copy everything below)
+--------------------------------------------------------------------------------
+[
+  {
+    "invoice_number": "TEST-001",
+    "invoice_date": "2024-12-06",
+    "due_date": "2024-12-20",
+    "seller_name": "My Company",
+    "buyer_name": "Customer Inc",
+    "currency": "USD",
+    "net_total": 100.0,
+    "tax_amount": 10.0,
+    "gross_total": 110.0
+  }
+]
+--------------------------------------------------------------------------------
+EXPECTED: Valid ✓ - No errors
+
+
+SAMPLE 3: INVOICE WITH ERRORS (Copy everything below)
+--------------------------------------------------------------------------------
+[
+  {
+    "invoice_number": "INV-ERROR-001",
+    "invoice_date": "2024-02-15",
+    "due_date": "2024-01-15",
+    "seller_name": "ACME Corp",
+    "buyer_name": "",
+    "currency": "EUR",
+    "net_total": 100.0,
+    "tax_amount": 19.0,
+    "gross_total": 200.0
+  }
+]
+--------------------------------------------------------------------------------
+EXPECTED: Invalid ✗ - Multiple errors:
+  - missing_field: buyer_name
+  - business_rule_failed: due_date_before_invoice_date
+  - business_rule_failed: tax_calculation_mismatch
+
+
+SAMPLE 4: MULTIPLE VALID INVOICES (Copy everything below)
+--------------------------------------------------------------------------------
+[
+  {
+    "invoice_number": "INV-001",
+    "invoice_date": "2024-01-15",
+    "due_date": "2024-02-15",
+    "seller_name": "ACME Corporation",
+    "buyer_name": "Example GmbH",
+    "currency": "EUR",
+    "net_total": 1000.00,
+    "tax_amount": 190.00,
+    "gross_total": 1190.00
+  },
+  {
+    "invoice_number": "INV-002",
+    "invoice_date": "2024-01-20",
+    "due_date": "2024-02-20",
+    "seller_name": "Tech Solutions Ltd",
+    "buyer_name": "Sample Industries AG",
+    "currency": "EUR",
+    "net_total": 2500.00,
+    "tax_amount": 475.00,
+    "gross_total": 2975.00
+  },
+  {
+    "invoice_number": "INV-003",
+    "invoice_date": "2024-01-25",
+    "due_date": "2024-02-25",
+    "seller_name": "Digital Services GmbH",
+    "buyer_name": "Test Corporation",
+    "currency": "EUR",
+    "net_total": 750.00,
+    "tax_amount": 142.50,
+    "gross_total": 892.50
+  }
+]
+--------------------------------------------------------------------------------
+EXPECTED: All 3 valid ✓
+
+
+SAMPLE 5: MIXED VALID AND INVALID (Copy everything below)
+--------------------------------------------------------------------------------
+[
+  {
+    "invoice_number": "INV-VALID-001",
+    "invoice_date": "2024-01-15",
+    "due_date": "2024-02-15",
+    "seller_name": "ACME Corp",
+    "buyer_name": "Client Inc",
+    "currency": "EUR",
+    "net_total": 100.0,
+    "tax_amount": 19.0,
+    "gross_total": 119.0
+  },
+  {
+    "invoice_number": "INV-INVALID-001",
+    "invoice_date": "2024-01-20",
+    "seller_name": "Tech Solutions",
+    "buyer_name": "",
+    "currency": "XYZ",
+    "net_total": 500.0,
+    "tax_amount": 50.0,
+    "gross_total": 550.0
+  }
+]
+--------------------------------------------------------------------------------
+EXPECTED: 1 valid ✓, 1 invalid ✗
+
+
+================================================================================
+HOW TO USE
+================================================================================
+
+METHOD 1: WEB UI (Easiest)
+1. Open: http://localhost:8080
+2. Click "Paste JSON" tab
+3. Copy any sample above
+4. Paste into text area
+5. Click "Validate JSON"
+6. See results!
+
+METHOD 2: API SWAGGER UI
+1. Open: http://localhost:8000/docs
+2. Click "POST /validate-json"
+3. Click "Try it out"
+4. Paste sample JSON
+5. Click "Execute"
+6. See response!
+
+METHOD 3: CLI
+1. Save sample to file (e.g., test.json)
+2. Run: python -m invoice_qc.cli validate --input test.json --report result.json
+3. View: type result.json
+
+================================================================================
+FILES AVAILABLE
+================================================================================
+
+sample_input.json          - 3 valid invoices
+sample_with_errors.json    - 3 invalid invoices
+sample_invoices.json       - 20 generated invoices (run: python generate_sample_invoices.py)
+
+================================================================================
+QUICK LINKS
+================================================================================
+
+Web UI:      http://localhost:8080
+API Docs:    http://localhost:8000/docs
+API Health:  http://localhost:8000/health
+
+================================================================================

@@ -1,0 +1,911 @@
+{
+  "results": [
+    {
+      "invoice_id": "INV-2024-0001",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0001",
+        "invoice_date": "2024-06-26",
+        "due_date": "2024-08-10",
+        "seller_name": "Digital Systems AG",
+        "seller_address": "321 Tech Park, Frankfurt",
+        "seller_tax_id": "DE456789012",
+        "buyer_name": "Demo Enterprises",
+        "buyer_address": "444 Partner Way, Leipzig",
+        "buyer_tax_id": "DE654321098",
+        "currency": "EUR",
+        "net_total": 6934.45,
+        "tax_amount": 1317.55,
+        "gross_total": 8252.0,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-8233",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 13,
+            "unit_price": 111.25,
+            "line_total": 1446.23
+          },
+          {
+            "description": "Professional Services",
+            "quantity": 16,
+            "unit_price": 121.98,
+            "line_total": 1951.7
+          },
+          {
+            "description": "Technical Support",
+            "quantity": 6,
+            "unit_price": 80.56,
+            "line_total": 483.36
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 18,
+            "unit_price": 169.62,
+            "line_total": 3053.16
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0002",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "missing_field: buyer_name"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0002",
+        "invoice_date": "2024-10-10",
+        "due_date": "2024-11-24",
+        "seller_name": "Global Services Ltd",
+        "seller_address": "789 Enterprise Rd, Hamburg",
+        "seller_tax_id": "DE345678901",
+        "buyer_name": "",
+        "buyer_address": "444 Partner Way, Leipzig",
+        "buyer_tax_id": "DE654321098",
+        "currency": "EUR",
+        "net_total": 16606.57,
+        "tax_amount": 3155.25,
+        "gross_total": 19761.82,
+        "payment_terms": "Net 15",
+        "external_reference": "PO-2024-4575",
+        "line_items": [
+          {
+            "description": "Training Session",
+            "quantity": 20,
+            "unit_price": 227.33,
+            "line_total": 4546.66
+          },
+          {
+            "description": "Development Work",
+            "quantity": 7,
+            "unit_price": 196.29,
+            "line_total": 1374.05
+          },
+          {
+            "description": "Software License",
+            "quantity": 19,
+            "unit_price": 562.41,
+            "line_total": 10685.87
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0003",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0003",
+        "invoice_date": "2024-01-14",
+        "due_date": "2024-01-29",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Example Industries",
+        "buyer_address": "111 Client St, Stuttgart",
+        "buyer_tax_id": "DE987654321",
+        "currency": "EUR",
+        "net_total": 14386.68,
+        "tax_amount": 2733.47,
+        "gross_total": 17120.15,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-6569",
+        "line_items": [
+          {
+            "description": "Software License",
+            "quantity": 16,
+            "unit_price": 899.17,
+            "line_total": 14386.68
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0004",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "missing_field: currency"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0004",
+        "invoice_date": "2024-12-24",
+        "due_date": "2025-02-07",
+        "seller_name": "Digital Systems AG",
+        "seller_address": "321 Tech Park, Frankfurt",
+        "seller_tax_id": "DE456789012",
+        "buyer_name": "Test Corporation",
+        "buyer_address": "333 Buyer Blvd, Düsseldorf",
+        "buyer_tax_id": "DE765432109",
+        "currency": null,
+        "net_total": 2483.78,
+        "tax_amount": 471.92,
+        "gross_total": 2955.7,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-3113",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 10,
+            "unit_price": 151.61,
+            "line_total": 1516.11
+          },
+          {
+            "description": "Technical Support",
+            "quantity": 18,
+            "unit_price": 53.76,
+            "line_total": 967.67
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0005",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: tax_calculation_mismatch (net: 17604.62 + tax: 3344.88 != gross: 20959.38682293148)"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0005",
+        "invoice_date": "2024-01-30",
+        "due_date": "2024-03-30",
+        "seller_name": "Tech Solutions GmbH",
+        "seller_address": "456 Innovation Ave, Munich",
+        "seller_tax_id": "DE234567890",
+        "buyer_name": "Demo Enterprises",
+        "buyer_address": "444 Partner Way, Leipzig",
+        "buyer_tax_id": "DE654321098",
+        "currency": "EUR",
+        "net_total": 17604.62,
+        "tax_amount": 3344.88,
+        "gross_total": 20959.38682293148,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-2035",
+        "line_items": [
+          {
+            "description": "Software License",
+            "quantity": 14,
+            "unit_price": 903.44,
+            "line_total": 12648.13
+          },
+          {
+            "description": "Development Work",
+            "quantity": 10,
+            "unit_price": 125.04,
+            "line_total": 1250.42
+          },
+          {
+            "description": "Training Session",
+            "quantity": 17,
+            "unit_price": 218.0,
+            "line_total": 3706.07
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0006",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: tax_calculation_mismatch (net: 8557.67 + tax: 1625.96 != gross: 10189.679936611143)"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0006",
+        "invoice_date": "2024-10-22",
+        "due_date": "2024-11-21",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Demo Enterprises",
+        "buyer_address": "444 Partner Way, Leipzig",
+        "buyer_tax_id": "DE654321098",
+        "currency": "EUR",
+        "net_total": 8557.67,
+        "tax_amount": 1625.96,
+        "gross_total": 10189.679936611143,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-9068",
+        "line_items": [
+          {
+            "description": "Training Session",
+            "quantity": 17,
+            "unit_price": 415.23,
+            "line_total": 7058.93
+          },
+          {
+            "description": "Professional Services",
+            "quantity": 10,
+            "unit_price": 149.87,
+            "line_total": 1498.74
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0007",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0007",
+        "invoice_date": "2024-07-16",
+        "due_date": "2024-08-15",
+        "seller_name": "Tech Solutions GmbH",
+        "seller_address": "456 Innovation Ave, Munich",
+        "seller_tax_id": "DE234567890",
+        "buyer_name": "Example Industries",
+        "buyer_address": "111 Client St, Stuttgart",
+        "buyer_tax_id": "DE987654321",
+        "currency": "EUR",
+        "net_total": 16508.28,
+        "tax_amount": 3136.57,
+        "gross_total": 19644.85,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-4492",
+        "line_items": [
+          {
+            "description": "Software License",
+            "quantity": 17,
+            "unit_price": 971.08,
+            "line_total": 16508.28
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0008",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "missing_field: buyer_name"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0008",
+        "invoice_date": "2024-07-05",
+        "due_date": "2024-09-03",
+        "seller_name": "Digital Systems AG",
+        "seller_address": "321 Tech Park, Frankfurt",
+        "seller_tax_id": "DE456789012",
+        "buyer_name": "",
+        "buyer_address": "222 Customer Ave, Cologne",
+        "buyer_tax_id": "DE876543210",
+        "currency": "EUR",
+        "net_total": 2962.93,
+        "tax_amount": 562.96,
+        "gross_total": 3525.89,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-6171",
+        "line_items": [
+          {
+            "description": "Technical Support",
+            "quantity": 2,
+            "unit_price": 55.23,
+            "line_total": 110.46
+          },
+          {
+            "description": "Development Work",
+            "quantity": 19,
+            "unit_price": 150.13,
+            "line_total": 2852.48
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0009",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: tax_calculation_mismatch (net: 3505.76 + tax: 666.09 != gross: 4175.693580095313)"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0009",
+        "invoice_date": "2024-02-07",
+        "due_date": "2024-04-07",
+        "seller_name": "Digital Systems AG",
+        "seller_address": "321 Tech Park, Frankfurt",
+        "seller_tax_id": "DE456789012",
+        "buyer_name": "Example Industries",
+        "buyer_address": "111 Client St, Stuttgart",
+        "buyer_tax_id": "DE987654321",
+        "currency": "EUR",
+        "net_total": 3505.76,
+        "tax_amount": 666.09,
+        "gross_total": 4175.693580095313,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-1844",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 3,
+            "unit_price": 191.36,
+            "line_total": 574.08
+          },
+          {
+            "description": "Development Work",
+            "quantity": 12,
+            "unit_price": 244.31,
+            "line_total": 2931.69
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0010",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: due_date_before_invoice_date"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0010",
+        "invoice_date": "2024-10-28",
+        "due_date": "2024-10-23",
+        "seller_name": "Tech Solutions GmbH",
+        "seller_address": "456 Innovation Ave, Munich",
+        "seller_tax_id": "DE234567890",
+        "buyer_name": "Sample Company GmbH",
+        "buyer_address": "222 Customer Ave, Cologne",
+        "buyer_tax_id": "DE876543210",
+        "currency": "EUR",
+        "net_total": 1605.65,
+        "tax_amount": 305.07,
+        "gross_total": 1910.72,
+        "payment_terms": "Net 15",
+        "external_reference": "PO-2024-2818",
+        "line_items": [
+          {
+            "description": "Technical Support",
+            "quantity": 19,
+            "unit_price": 84.51,
+            "line_total": 1605.65
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0011",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0011",
+        "invoice_date": "2024-02-21",
+        "due_date": "2024-03-07",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Demo Enterprises",
+        "buyer_address": "444 Partner Way, Leipzig",
+        "buyer_tax_id": "DE654321098",
+        "currency": "EUR",
+        "net_total": 13194.73,
+        "tax_amount": 2507.0,
+        "gross_total": 15701.73,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-7793",
+        "line_items": [
+          {
+            "description": "Technical Support",
+            "quantity": 14,
+            "unit_price": 80.11,
+            "line_total": 1121.57
+          },
+          {
+            "description": "Software License",
+            "quantity": 11,
+            "unit_price": 654.55,
+            "line_total": 7200.02
+          },
+          {
+            "description": "Software License",
+            "quantity": 8,
+            "unit_price": 609.14,
+            "line_total": 4873.14
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0012",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0012",
+        "invoice_date": "2024-02-13",
+        "due_date": "2024-02-28",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Test Corporation",
+        "buyer_address": "333 Buyer Blvd, Düsseldorf",
+        "buyer_tax_id": "DE765432109",
+        "currency": "EUR",
+        "net_total": 30776.58,
+        "tax_amount": 5847.55,
+        "gross_total": 36624.13,
+        "payment_terms": "Net 15",
+        "external_reference": "PO-2024-6333",
+        "line_items": [
+          {
+            "description": "Training Session",
+            "quantity": 18,
+            "unit_price": 385.64,
+            "line_total": 6941.56
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 6,
+            "unit_price": 84.7,
+            "line_total": 508.23
+          },
+          {
+            "description": "Development Work",
+            "quantity": 18,
+            "unit_price": 193.83,
+            "line_total": 3488.89
+          },
+          {
+            "description": "Software License",
+            "quantity": 18,
+            "unit_price": 720.75,
+            "line_total": 12973.54
+          },
+          {
+            "description": "Training Session",
+            "quantity": 18,
+            "unit_price": 381.35,
+            "line_total": 6864.36
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0013",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0013",
+        "invoice_date": "2024-06-12",
+        "due_date": "2024-08-11",
+        "seller_name": "Global Services Ltd",
+        "seller_address": "789 Enterprise Rd, Hamburg",
+        "seller_tax_id": "DE345678901",
+        "buyer_name": "Sample Company GmbH",
+        "buyer_address": "222 Customer Ave, Cologne",
+        "buyer_tax_id": "DE876543210",
+        "currency": "EUR",
+        "net_total": 12028.96,
+        "tax_amount": 2285.5,
+        "gross_total": 14314.46,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-1872",
+        "line_items": [
+          {
+            "description": "Development Work",
+            "quantity": 6,
+            "unit_price": 153.62,
+            "line_total": 921.75
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 20,
+            "unit_price": 174.86,
+            "line_total": 3497.22
+          },
+          {
+            "description": "Software License",
+            "quantity": 11,
+            "unit_price": 546.78,
+            "line_total": 6014.6
+          },
+          {
+            "description": "Technical Support",
+            "quantity": 20,
+            "unit_price": 50.17,
+            "line_total": 1003.4
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 4,
+            "unit_price": 148.0,
+            "line_total": 591.98
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0014",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: tax_calculation_mismatch (net: 1595.85 + tax: 303.21 != gross: 1905.3928423361292)"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0014",
+        "invoice_date": "2024-03-25",
+        "due_date": "2024-05-09",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Example Industries",
+        "buyer_address": "111 Client St, Stuttgart",
+        "buyer_tax_id": "DE987654321",
+        "currency": "EUR",
+        "net_total": 1595.85,
+        "tax_amount": 303.21,
+        "gross_total": 1905.3928423361292,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-5185",
+        "line_items": [
+          {
+            "description": "Professional Services",
+            "quantity": 6,
+            "unit_price": 120.77,
+            "line_total": 724.64
+          },
+          {
+            "description": "Development Work",
+            "quantity": 6,
+            "unit_price": 145.2,
+            "line_total": 871.21
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0015",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "missing_field: currency"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0015",
+        "invoice_date": "2024-05-10",
+        "due_date": "2024-06-09",
+        "seller_name": "Tech Solutions GmbH",
+        "seller_address": "456 Innovation Ave, Munich",
+        "seller_tax_id": "DE234567890",
+        "buyer_name": "Sample Company GmbH",
+        "buyer_address": "222 Customer Ave, Cologne",
+        "buyer_tax_id": "DE876543210",
+        "currency": null,
+        "net_total": 5137.16,
+        "tax_amount": 976.06,
+        "gross_total": 6113.22,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-8765",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 10,
+            "unit_price": 86.48,
+            "line_total": 864.79
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 1,
+            "unit_price": 101.02,
+            "line_total": 101.02
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 9,
+            "unit_price": 165.93,
+            "line_total": 1493.4
+          },
+          {
+            "description": "Training Session",
+            "quantity": 10,
+            "unit_price": 267.79,
+            "line_total": 2677.94
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0016",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: tax_calculation_mismatch (net: 7208.21 + tax: 1369.56 != gross: 8582.915455172566)"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0016",
+        "invoice_date": "2024-01-26",
+        "due_date": "2024-02-25",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Example Industries",
+        "buyer_address": "111 Client St, Stuttgart",
+        "buyer_tax_id": "DE987654321",
+        "currency": "EUR",
+        "net_total": 7208.21,
+        "tax_amount": 1369.56,
+        "gross_total": 8582.915455172566,
+        "payment_terms": "Net 15",
+        "external_reference": "PO-2024-2665",
+        "line_items": [
+          {
+            "description": "Development Work",
+            "quantity": 15,
+            "unit_price": 248.04,
+            "line_total": 3720.62
+          },
+          {
+            "description": "Technical Support",
+            "quantity": 18,
+            "unit_price": 76.53,
+            "line_total": 1377.59
+          },
+          {
+            "description": "Technical Support",
+            "quantity": 6,
+            "unit_price": 88.77,
+            "line_total": 532.61
+          },
+          {
+            "description": "Development Work",
+            "quantity": 10,
+            "unit_price": 146.71,
+            "line_total": 1467.12
+          },
+          {
+            "description": "Professional Services",
+            "quantity": 1,
+            "unit_price": 110.26,
+            "line_total": 110.26
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0017",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: tax_calculation_mismatch (net: 2890.26 + tax: 549.15 != gross: 3447.7583209680074)"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0017",
+        "invoice_date": "2024-10-25",
+        "due_date": "2024-12-24",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Demo Enterprises",
+        "buyer_address": "444 Partner Way, Leipzig",
+        "buyer_tax_id": "DE654321098",
+        "currency": "EUR",
+        "net_total": 2890.26,
+        "tax_amount": 549.15,
+        "gross_total": 3447.7583209680074,
+        "payment_terms": "Net 30",
+        "external_reference": "PO-2024-4698",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 18,
+            "unit_price": 113.02,
+            "line_total": 2034.31
+          },
+          {
+            "description": "Training Session",
+            "quantity": 2,
+            "unit_price": 427.98,
+            "line_total": 855.95
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0018",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0018",
+        "invoice_date": "2024-05-10",
+        "due_date": "2024-05-25",
+        "seller_name": "Digital Systems AG",
+        "seller_address": "321 Tech Park, Frankfurt",
+        "seller_tax_id": "DE456789012",
+        "buyer_name": "Test Corporation",
+        "buyer_address": "333 Buyer Blvd, Düsseldorf",
+        "buyer_tax_id": "DE765432109",
+        "currency": "EUR",
+        "net_total": 15236.96,
+        "tax_amount": 2895.02,
+        "gross_total": 18131.98,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-7539",
+        "line_items": [
+          {
+            "description": "Technical Support",
+            "quantity": 9,
+            "unit_price": 62.61,
+            "line_total": 563.52
+          },
+          {
+            "description": "Training Session",
+            "quantity": 11,
+            "unit_price": 346.42,
+            "line_total": 3810.63
+          },
+          {
+            "description": "Technical Support",
+            "quantity": 20,
+            "unit_price": 94.29,
+            "line_total": 1885.86
+          },
+          {
+            "description": "Development Work",
+            "quantity": 15,
+            "unit_price": 212.82,
+            "line_total": 3192.25
+          },
+          {
+            "description": "Software License",
+            "quantity": 8,
+            "unit_price": 723.09,
+            "line_total": 5784.7
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0019",
+      "source_file": "unknown",
+      "is_valid": true,
+      "errors": [],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0019",
+        "invoice_date": "2024-07-16",
+        "due_date": "2024-08-15",
+        "seller_name": "ACME Corporation",
+        "seller_address": "123 Business St, Berlin",
+        "seller_tax_id": "DE123456789",
+        "buyer_name": "Example Industries",
+        "buyer_address": "111 Client St, Stuttgart",
+        "buyer_tax_id": "DE987654321",
+        "currency": "EUR",
+        "net_total": 5895.54,
+        "tax_amount": 1120.15,
+        "gross_total": 7015.69,
+        "payment_terms": "Net 15",
+        "external_reference": "PO-2024-6283",
+        "line_items": [
+          {
+            "description": "Technical Support",
+            "quantity": 16,
+            "unit_price": 52.52,
+            "line_total": 840.39
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 19,
+            "unit_price": 178.36,
+            "line_total": 3388.86
+          },
+          {
+            "description": "Professional Services",
+            "quantity": 6,
+            "unit_price": 115.75,
+            "line_total": 694.48
+          },
+          {
+            "description": "Development Work",
+            "quantity": 8,
+            "unit_price": 121.48,
+            "line_total": 971.81
+          }
+        ]
+      }
+    },
+    {
+      "invoice_id": "INV-2024-0020",
+      "source_file": "unknown",
+      "is_valid": false,
+      "errors": [
+        "business_rule_failed: due_date_before_invoice_date"
+      ],
+      "invoice_data": {
+        "invoice_number": "INV-2024-0020",
+        "invoice_date": "2024-02-20",
+        "due_date": "2024-02-15",
+        "seller_name": "Global Services Ltd",
+        "seller_address": "789 Enterprise Rd, Hamburg",
+        "seller_tax_id": "DE345678901",
+        "buyer_name": "Sample Company GmbH",
+        "buyer_address": "222 Customer Ave, Cologne",
+        "buyer_tax_id": "DE876543210",
+        "currency": "EUR",
+        "net_total": 32026.28,
+        "tax_amount": 6084.99,
+        "gross_total": 38111.27,
+        "payment_terms": "Net 45",
+        "external_reference": "PO-2024-9772",
+        "line_items": [
+          {
+            "description": "Training Session",
+            "quantity": 18,
+            "unit_price": 252.51,
+            "line_total": 4545.15
+          },
+          {
+            "description": "Development Work",
+            "quantity": 20,
+            "unit_price": 216.75,
+            "line_total": 4335.04
+          },
+          {
+            "description": "Training Session",
+            "quantity": 20,
+            "unit_price": 445.76,
+            "line_total": 8915.1
+          },
+          {
+            "description": "Software License",
+            "quantity": 15,
+            "unit_price": 869.99,
+            "line_total": 13049.88
+          },
+          {
+            "description": "Professional Services",
+            "quantity": 11,
+            "unit_price": 107.37,
+            "line_total": 1181.1
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "total_invoices": 20,
+    "valid_invoices": 8,
+    "invalid_invoices": 12,
+    "validation_rate": "40.0%",
+    "error_counts": {
+      "missing_field: buyer_name": 2,
+      "missing_field: currency": 2,
+      "business_rule_failed: tax_calculation_mismatch (net: 17604.62 + tax: 3344.88 != gross: 20959.38682293148)": 1,
+      "business_rule_failed: tax_calculation_mismatch (net: 8557.67 + tax: 1625.96 != gross: 10189.679936611143)": 1,
+      "business_rule_failed: tax_calculation_mismatch (net: 3505.76 + tax: 666.09 != gross: 4175.693580095313)": 1,
+      "business_rule_failed: due_date_before_invoice_date": 2,
+      "business_rule_failed: tax_calculation_mismatch (net: 1595.85 + tax: 303.21 != gross: 1905.3928423361292)": 1,
+      "business_rule_failed: tax_calculation_mismatch (net: 7208.21 + tax: 1369.56 != gross: 8582.915455172566)": 1,
+      "business_rule_failed: tax_calculation_mismatch (net: 2890.26 + tax: 549.15 != gross: 3447.7583209680074)": 1
+    }
+  }
+}

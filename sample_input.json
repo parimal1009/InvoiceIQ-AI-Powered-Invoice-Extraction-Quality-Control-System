@@ -1,0 +1,77 @@
+[
+  {
+    "invoice_number": "INV-2024-001",
+    "invoice_date": "2024-01-15",
+    "due_date": "2024-02-15",
+    "seller_name": "ACME Corporation",
+    "seller_address": "123 Business Street, Berlin, Germany",
+    "seller_tax_id": "DE123456789",
+    "buyer_name": "Example GmbH",
+    "buyer_address": "456 Client Avenue, Munich, Germany",
+    "buyer_tax_id": "DE987654321",
+    "currency": "EUR",
+    "net_total": 1000.00,
+    "tax_amount": 190.00,
+    "gross_total": 1190.00,
+    "payment_terms": "Net 30",
+    "external_reference": "PO-2024-100",
+    "line_items": [
+      {
+        "description": "Professional Services - Consulting",
+        "quantity": 10,
+        "unit_price": 100.00,
+        "line_total": 1000.00
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-2024-002",
+    "invoice_date": "2024-01-20",
+    "due_date": "2024-02-20",
+    "seller_name": "Tech Solutions Ltd",
+    "seller_address": "789 Innovation Park, Hamburg, Germany",
+    "seller_tax_id": "DE234567890",
+    "buyer_name": "Sample Industries AG",
+    "buyer_address": "321 Customer Road, Frankfurt, Germany",
+    "buyer_tax_id": "DE876543210",
+    "currency": "EUR",
+    "net_total": 2500.00,
+    "tax_amount": 475.00,
+    "gross_total": 2975.00,
+    "payment_terms": "Net 45",
+    "external_reference": "PO-2024-101",
+    "line_items": [
+      {
+        "description": "Software License - Annual",
+        "quantity": 5,
+        "unit_price": 500.00,
+        "line_total": 2500.00
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-2024-003",
+    "invoice_date": "2024-01-25",
+    "due_date": "2024-02-10",
+    "seller_name": "Digital Services GmbH",
+    "seller_address": "555 Tech Boulevard, Stuttgart, Germany",
+    "seller_tax_id": "DE345678901",
+    "buyer_name": "Test Corporation",
+    "buyer_address": "888 Business Plaza, Cologne, Germany",
+    "buyer_tax_id": "DE765432109",
+    "currency": "EUR",
+    "net_total": 750.00,
+    "tax_amount": 142.50,
+    "gross_total": 892.50,
+    "payment_terms": "Net 15",
+    "external_reference": "PO-2024-102",
+    "line_items": [
+      {
+        "description": "Web Development",
+        "quantity": 5,
+        "unit_price": 150.00,
+        "line_total": 750.00
+      }
+    ]
+  }
+]

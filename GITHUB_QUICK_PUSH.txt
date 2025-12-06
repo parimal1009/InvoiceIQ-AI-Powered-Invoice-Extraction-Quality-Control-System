@@ -1,0 +1,164 @@
+================================================================================
+                    PUSH TO GITHUB - QUICK REFERENCE
+================================================================================
+
+FASTEST WAY (Automated Script):
+────────────────────────────────────────────────────────────────────────────
+
+Windows:
+  push_to_github.bat
+
+Linux/Mac:
+  chmod +x push_to_github.sh
+  ./push_to_github.sh
+
+This handles everything automatically!
+
+================================================================================
+
+MANUAL WAY (Step by Step):
+────────────────────────────────────────────────────────────────────────────
+
+1. Initialize Git:
+   git init
+
+2. Configure Git (first time only):
+   git config user.name "Your Name"
+   git config user.email "your@email.com"
+
+3. Add all files:
+   git add .
+
+4. Commit:
+   git commit -m "Initial commit: Invoice QC Service"
+
+5. Add remote:
+   git remote add origin https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System.git
+
+6. Push:
+   git branch -M main
+   git push -u origin main
+
+7. Enter GitHub credentials when prompted
+
+================================================================================
+
+VERIFY SUCCESS:
+────────────────────────────────────────────────────────────────────────────
+
+Visit: https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+You should see:
+  ✓ All Python files
+  ✓ All documentation
+  ✓ All configuration files
+  ✓ Your commit message
+
+================================================================================
+
+AFTER PUSH:
+────────────────────────────────────────────────────────────────────────────
+
+1. Add video link to README.md:
+   git add README.md
+   git commit -m "Add video demonstration link"
+   git push
+
+2. Add collaborators:
+   - Go to Settings → Collaborators
+   - Add: deeplogicaitech
+   - Add: csvinay
+
+3. Share repository link for submission
+
+================================================================================
+
+TROUBLESHOOTING:
+────────────────────────────────────────────────────────────────────────────
+
+"Repository not found"
+  → Check URL is correct
+  → Verify repository exists on GitHub
+
+"Authentication failed"
+  → Use personal access token (not password)
+  → Get token from: https://github.com/settings/tokens
+
+"fatal: not a git repository"
+  → Run: git init
+  → Then add remote and push
+
+"Updates were rejected"
+  → Run: git pull origin main
+  → Then: git push origin main
+
+================================================================================
+
+GITHUB CREDENTIALS:
+────────────────────────────────────────────────────────────────────────────
+
+Username: Your GitHub username
+
+Password: Personal Access Token
+  1. Go to: https://github.com/settings/tokens
+  2. Click "Generate new token"
+  3. Select: repo, workflow
+  4. Copy token
+  5. Use as password
+
+================================================================================
+
+REPOSITORY URL:
+────────────────────────────────────────────────────────────────────────────
+
+https://github.com/parimal1009/InvoiceIQ-AI-Powered-Invoice-Extraction-Quality-Control-System
+
+Share this link for submission!
+
+================================================================================
+
+WHAT GETS PUSHED:
+────────────────────────────────────────────────────────────────────────────
+
+✓ invoice_qc/          - All Python code
+✓ frontend/            - Web UI files
+✓ *.md files           - All documentation
+✓ requirements.txt     - Dependencies
+✓ .env                 - Configuration
+✓ All scripts          - CLI, API, tests
+
+✗ venv/                - Virtual environment (ignored)
+✗ __pycache__/         - Python cache (ignored)
+✗ .pyc files           - Compiled Python (ignored)
+
+================================================================================
+
+QUICK COMMANDS:
+────────────────────────────────────────────────────────────────────────────
+
+Check status:
+  git status
+
+View commits:
+  git log
+
+View remote:
+  git remote -v
+
+View branches:
+  git branch -a
+
+Update after changes:
+  git add .
+  git commit -m "Your message"
+  git push
+
+================================================================================
+
+YOU'RE READY! 🚀
+
+Run: push_to_github.bat (Windows) or ./push_to_github.sh (Linux/Mac)
+
+Then visit your repository to verify!
+
+================================================================================

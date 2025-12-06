@@ -1,0 +1,70 @@
+[
+  {
+    "invoice_number": "INV-ERROR-001",
+    "invoice_date": "2024-01-15",
+    "due_date": "2024-01-10",
+    "seller_name": "ACME Corp",
+    "seller_address": "123 Street",
+    "seller_tax_id": "DE123456789",
+    "buyer_name": "",
+    "buyer_address": "456 Avenue",
+    "buyer_tax_id": "DE987654321",
+    "currency": "EUR",
+    "net_total": 100.00,
+    "tax_amount": 19.00,
+    "gross_total": 120.00,
+    "payment_terms": "Net 30",
+    "external_reference": "PO-001",
+    "line_items": [
+      {
+        "description": "Service",
+        "quantity": 1,
+        "unit_price": 100.00,
+        "line_total": 100.00
+      }
+    ]
+  },
+  {
+    "invoice_number": "INV-ERROR-002",
+    "invoice_date": "2024-01-20",
+    "due_date": "2024-02-20",
+    "seller_name": "Tech Solutions",
+    "seller_address": "789 Road",
+    "seller_tax_id": "DE234567890",
+    "buyer_name": "Client Inc",
+    "buyer_address": "321 Plaza",
+    "buyer_tax_id": "DE876543210",
+    "currency": "XYZ",
+    "net_total": 500.00,
+    "tax_amount": 50.00,
+    "gross_total": 550.00,
+    "payment_terms": "Net 15",
+    "external_reference": "PO-002",
+    "line_items": []
+  },
+  {
+    "invoice_number": "INV-ERROR-003",
+    "invoice_date": "2024-01-25",
+    "due_date": "2024-02-25",
+    "seller_name": "Digital Services",
+    "seller_address": "555 Boulevard",
+    "seller_tax_id": "DE345678901",
+    "buyer_name": "Test Corp",
+    "buyer_address": "888 Street",
+    "buyer_tax_id": "DE765432109",
+    "currency": "EUR",
+    "net_total": 1000.00,
+    "tax_amount": 190.00,
+    "gross_total": 1190.00,
+    "payment_terms": "Net 30",
+    "external_reference": "PO-003",
+    "line_items": [
+      {
+        "description": "Product A",
+        "quantity": 10,
+        "unit_price": 50.00,
+        "line_total": 500.00
+      }
+    ]
+  }
+]
